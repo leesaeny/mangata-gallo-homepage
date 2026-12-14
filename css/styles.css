@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --header-height: 100px;
+    --nav-height: 3rem;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    display: flex;
+    height: var(--header-height);
+    width: 100%;
+    margin: 0 auto;
+    background-color: #333;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+header img {
+    display: block;
+    max-width: 700px;
+    width: 70%;
+    height: auto;
+    margin: 0 auto;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: var(--nav-height);
+    margin-bottom: calc(-1 * var(--nav-height));
+    color: #fff;
+    padding: 0.5rem 0;
+    text-align: center;
+    position: sticky;
+    top: var(--header-height);
+    z-index: 2;
+    background-color: rgba(51, 51, 51, 0.7);
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    font-size: 0.8rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 1rem;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    text-decoration: underline;
+}
+
+header a:focus-visible,
+nav a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    min-height: 400px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url('../assets/images/jewelry-principal.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    display: flex;
+    padding: calc(var(--nav-height) + 1rem) 1.5rem 1rem;
+    flex-direction: column;
+    color: #fff;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.hero-content h1 {
+    font-size: 2rem;
+    font-family: "Bodoni Moda", serif;
+    font-weight: 400;
+}
+
+.hero-content p {
+    font-size: 1rem;
+    font-family: "Jost", sans-serif;
+}
+
+.sections {
+    max-width: 1200px;
+    min-height: 400px;
+    padding: 1.5rem;
+    margin: auto;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.section {
+    flex: 1;
+    min-width: 0;
+}
+
+.section img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.section h2 {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    font-family: "Bodoni Moda", serif;
+}
+
+.section p {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    font-family: "Jost", sans-serif;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    font-size: 0.8rem;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+}
+
+.footer-content > div {
+    flex: 1;
+}
+
+.footer-content > div:first-child {
+    text-align: left;
+}
+
+.footer-content > div:last-child {
+    text-align: right;
+}
+
+.footer-content img {
+    display: block;
+    max-width: 100px;
+    height: auto;
+}
+
+/* Celulares */
+@media (max-width: 768px) {
+    nav a {
+        margin: 0 0.5rem;
+    }
+
+    .sections {
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem;
+    }
+}
