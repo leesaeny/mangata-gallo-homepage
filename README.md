@@ -2,6 +2,8 @@
 
 Página inicial responsiva para uma joalheria fictícia, desenvolvida como projeto final do curso **HTML and CSS in Depth**, da Meta, pela Coursera.
 
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Visualizar%20projeto-222222?style=for-the-badge&logo=github)](https://leesaeny.github.io/mangata-gallo-homepage/)
+
 **HTML5 · CSS3 · Flexbox · Design responsivo**
 
 **Avaliação acadêmica: 100% (5/5 pontos).**
